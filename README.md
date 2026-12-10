@@ -1,12 +1,3 @@
-This project focuses on analyzing customer sales data to identify patterns and generate meaningful business insights. It covers data cleaning, exploratory data analysis, data visualization, and interactive dashboard development.
-
-## 1. Problem Statement
-The original customer sales dataset contained missing values, duplicate records, and unusual numerical values.
-
-The objective is to clean and prepare the dataset, analyze customer and sales patterns, and present useful findings through an interactive dashboard.
-
-## 2. Dataset Information
-- Dataset: Customer Sales Dataset
 \# Customer Sales Data Analytics – Final Project
 
 
